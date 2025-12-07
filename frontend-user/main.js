@@ -1,6 +1,6 @@
 console.log("JS LOADED ✅");
 
-const backendURL = "http://localhost:5000";
+const backendURL = "https://aifeedbacksystem.onrender.com";
 
 const stars = document.querySelectorAll(".star");
 const ratingText = document.getElementById("ratingText");

@@ -1,4 +1,4 @@
-const backendURL = "http://localhost:5000";
+const backendURL = "https://aifeedbacksystem.onrender.com";
 
 const ratingFilter = document.getElementById("ratingFilter");
 const sortSelect = document.getElementById("sortSelect");
@@ -88,5 +88,5 @@ refreshBtn.addEventListener("click", () => { loadAnalytics(); loadReviews(); });
 
 loadAnalytics();
 loadReviews();
-setInterval(loadAnalytics, 15000); // refresh analytics periodically
-setInterval(loadReviews, 10000); // keep live-ish
+setInterval(loadAnalytics, 15000); 
+setInterval(loadReviews, 10000); 
